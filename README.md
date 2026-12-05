@@ -1,46 +1,32 @@
-# ☁️ CloudyVixie
+# CloudyVixie
 
-**`Estudante de Informática | Desenvolvedora em formação`**
+Estudante de Informática e desenvolvedora em formação.
 
-Olá! Sou estudante de Informática e gosto de explorar a tecnologia por meio da programação e do desenvolvimento de projetos próprios.
+Este perfil reúne projetos pessoais, exercícios e experimentos desenvolvidos durante meus estudos. Tenho interesse em entender como aplicações funcionam, desde a lógica até a organização dos dados e a interface.
 
-Utilizo este espaço para compartilhar projetos, experimentar ideias e registrar meu aprendizado na área de tecnologia.
+## Tecnologias
 
----
+- Python
+- Java
+- JavaScript
+- PHP
+- HTML e CSS
+- SQL
+- PostgreSQL e MariaDB
 
-### ☁️ Linguagens e Tecnologias
+## Áreas de interesse
 
-<p align="left">
-  <img align="center" alt="Python" title="Python" width="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" />
-  <img align="center" alt="Java" title="Java" width="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" />
-  <img align="center" alt="JavaScript" title="JavaScript" width="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" />
-  <img align="center" alt="PHP" title="PHP" width="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" />
-  <img align="center" alt="HTML5" title="HTML5" width="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" />
-  <img align="center" alt="CSS3" title="CSS3" width="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" />
-  <img align="center" alt="SQL" title="SQL" height="35" src="https://img.shields.io/badge/SQL-4169E1?style=flat&logo=postgresql&logoColor=white" />
-</p>
-
----
-
-### 🌥️ Áreas de Interesse
-
-- Desenvolvimento de aplicações web
+- Desenvolvimento de aplicações
 - Programação e automação com Python
-- Bancos de dados e SQL
+- Bancos de dados e modelagem SQL
 - APIs e integração entre sistemas
 - Análise de dados
 - Segurança da informação
 
----
+## Projetos
 
-### 📊 Linguagens mais utilizadas
+Os repositórios públicos estão organizados no meu perfil. Cada projeto possui seu próprio README com contexto, tecnologias e instruções de execução.
 
-<p align="left">
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=CloudyVixie&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br" alt="Gráfico das linguagens mais utilizadas" />
-</p>
+## Contato
 
----
-
-<p align="center">
-  <i>Aprendendo, desenvolvendo e construindo projetos.</i>
-</p>
+- GitHub: [@CloudyVixie](https://github.com/CloudyVixie)
